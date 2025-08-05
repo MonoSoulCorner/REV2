@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Metadata Generator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 AI Metadata Generator</h1>
+
+    <label for="apiKey">Your Gemini API Key</label>
+    <input type="password" id="apiKey" placeholder="Enter your Google API Key" />
+
+    <label for="imageUpload">Upload Image(s)</label>
+    <input type="file" id="imageUpload" multiple accept="image/*" />
+
+    <button id="generateBtn">Generate Metadata</button>
+    <button id="exportBtn" disabled>Export CSV</button>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
